@@ -14,7 +14,7 @@ And here's after searching for a city — weather data shows up inside the card:
 
 Here's a quick demo:
 
-[▶ Watch Demo Video](https://drive.google.com/your-link-here)
+[▶ Watch Demo Video](https://drive.google.com/file/d/1s1q5tlkpJsGGJpt6-atbcipd5goP_X2Y/view?usp=sharing)
 
 ## How to run
 
